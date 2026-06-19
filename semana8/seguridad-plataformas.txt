@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios sin su consentimiento.
+2. Utilizar contraseñas seguras y proteger las credenciales de acceso.
+3. Implementar conexiones seguras mediante protocolos como HTTPS.
+4. Registrar y monitorear los accesos al sistema para detectar actividades sospechosas.
+5. Limitar el acceso a información sensible según los roles y permisos de cada usuario.
